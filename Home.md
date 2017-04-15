@@ -4,7 +4,7 @@ Bootybot is a simple Discord bot written in Python. At the moment it is not reco
 
 ## TODO (pages to create)
 
-* [Installation Guide|installation]
-* [Commands|commands]
-* [Examples|examples]
-* [FAQ|faq]
+* [[Installation Guide|installation]]
+* [[Commands|commands]]
+* [[Examples|examples]]
+* [[FAQ|faq]]
